@@ -4,6 +4,5 @@ The basic tutorial for [Tutorial](http://www.instructables.com/id/Arduino-Wirele
 
 The guide for [Digital Read](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/)
 
-
-
+See also some [tips](http://www.instructables.com/topics/How-can-i-send-2-potentiometer-values-over-xbee-us/).
 
